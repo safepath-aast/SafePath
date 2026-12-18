@@ -1,0 +1,130 @@
+gyro bias: 1.46 2.70 0.12 deg/s
+EVENT peak=1.77 g  prob=0.387  crash=0  inference=1001 us
+EVENT peak=1.53 g  prob=0.437  crash=0  inference=786 us
+EVENT peak=1.69 g  prob=0.432  crash=0  inference=743 us
+EVENT peak=1.80 g  prob=0.536  crash=0  inference=720 us
+EVENT peak=1.76 g  prob=0.547  crash=0  inference=694 us
+EVENT peak=1.70 g  prob=0.390  crash=0  inference=693 us
+EVENT peak=1.51 g  prob=0.521  crash=0  inference=716 us
+EVENT peak=1.70 g  prob=0.608  crash=0  inference=711 us
+EVENT peak=1.76 g  prob=0.514  crash=0  inference=703 us
+EVENT peak=1.73 g  prob=0.492  crash=0  inference=687 us
+EVENT peak=6.12 g  prob=0.897  crash=1  inference=972 us
+>>> CRASH DETECTED (prob 0.897)
+EVENT peak=3.90 g  prob=0.886  crash=1  inference=804 us
+>>> CRASH DETECTED (prob 0.886)
+EVENT peak=3.37 g  prob=0.789  crash=1  inference=802 us
+>>> CRASH DETECTED (prob 0.789)
+EVENT peak=2.48 g  prob=0.890  crash=1  inference=802 us
+>>> CRASH DETECTED (prob 0.890)
+EVENT peak=4.88 g  prob=0.886  crash=1  inference=793 us
+>>> CRASH DETECTED (prob 0.886)
+EVENT peak=2.91 g  prob=0.888  crash=1  inference=785 us
+>>> CRASH DETECTED (prob 0.888)
+EVENT peak=4.20 g  prob=0.922  crash=1  inference=797 us
+>>> CRASH DETECTED (prob 0.922)
+EVENT peak=4.18 g  prob=0.917  crash=1  inference=781 us
+>>> CRASH DETECTED (prob 0.917)
+EVENT peak=2.68 g  prob=0.906  crash=1  inference=794 us
+>>> CRASH DETECTED (prob 0.906)
+EVENT peak=1.99 g  prob=0.400  crash=0  inference=837 us
+EVENT peak=2.02 g  prob=0.039  crash=0  inference=762 us
+EVENT peak=1.80 g  prob=0.147  crash=0  inference=747 us
+EVENT peak=1.74 g  prob=0.119  crash=0  inference=671 us
+EVENT peak=1.85 g  prob=0.072  crash=0  inference=650 us
+EVENT peak=1.77 g  prob=0.040  crash=0  inference=688 us
+EVENT peak=1.77 g  prob=0.127  crash=0  inference=696 us
+EVENT peak=2.16 g  prob=0.578  crash=0  inference=869 us
+EVENT peak=1.51 g  prob=0.441  crash=0  inference=798 us
+EVENT peak=1.68 g  prob=0.253  crash=0  inference=766 us
+EVENT peak=1.76 g  prob=0.275  crash=0  inference=768 us
+EVENT peak=1.57 g  prob=0.169  crash=0  inference=720 us
+EVENT peak=2.78 g  prob=0.269  crash=0  inference=788 us
+EVENT peak=2.28 g  prob=0.378  crash=0  inference=753 us
+EVENT peak=2.91 g  prob=0.383  crash=0  inference=716 us
+EVENT peak=2.18 g  prob=0.171  crash=0  inference=696 us
+EVENT peak=2.07 g  prob=0.224  crash=0  inference=772 us
+EVENT peak=2.15 g  prob=0.712  crash=1  inference=870 us
+>>> CRASH DETECTED (prob 0.712)
+EVENT peak=3.48 g  prob=0.847  crash=1  inference=834 us
+>>> CRASH DETECTED (prob 0.847)
+EVENT peak=1.70 g  prob=0.826  crash=1  inference=820 us
+>>> CRASH DETECTED (prob 0.826)
+EVENT peak=1.66 g  prob=0.336  crash=0  inference=834 us
+EVENT peak=2.23 g  prob=0.751  crash=1  inference=815 us
+>>> CRASH DETECTED (prob 0.751)
+EVENT peak=1.94 g  prob=0.660  crash=1  inference=759 us
+>>> CRASH DETECTED (prob 0.660)
+EVENT peak=2.37 g  prob=0.556  crash=0  inference=752 us
+EVENT peak=1.95 g  prob=0.701  crash=1  inference=732 us
+>>> CRASH DETECTED (prob 0.701)
+EVENT peak=3.24 g  prob=0.618  crash=0  inference=780 us
+EVENT peak=1.80 g  prob=0.406  crash=0  inference=767 us
+EVENT peak=2.08 g  prob=0.543  crash=0  inference=788 us
+EVENT peak=2.29 g  prob=0.518  crash=0  inference=778 us
+EVENT peak=2.33 g  prob=0.503  crash=0  inference=750 us
+EVENT peak=3.70 g  prob=0.822  crash=1  inference=889 us
+>>> CRASH DETECTED (prob 0.822)
+EVENT peak=3.47 g  prob=0.660  crash=1  inference=795 us
+>>> CRASH DETECTED (prob 0.660)
+EVENT peak=3.99 g  prob=0.675  crash=1  inference=778 us
+>>> CRASH DETECTED (prob 0.675)
+EVENT peak=2.90 g  prob=0.638  crash=1  inference=771 us
+>>> CRASH DETECTED (prob 0.638)
+EVENT peak=2.71 g  prob=0.605  crash=0  inference=768 us
+EVENT peak=3.78 g  prob=0.727  crash=1  inference=808 us
+>>> CRASH DETECTED (prob 0.727)
+EVENT peak=3.05 g  prob=0.346  crash=0  inference=764 us
+EVENT peak=2.86 g  prob=0.607  crash=0  inference=801 us
+EVENT peak=2.41 g  prob=0.566  crash=0  inference=791 us
+EVENT peak=2.52 g  prob=0.555  crash=0  inference=805 us
+EVENT peak=2.31 g  prob=0.563  crash=0  inference=765 us
+EVENT peak=2.17 g  prob=0.443  crash=0  inference=746 us
+EVENT peak=3.54 g  prob=0.656  crash=1  inference=765 us
+>>> CRASH DETECTED (prob 0.656)
+EVENT peak=3.12 g  prob=0.640  crash=1  inference=768 us
+>>> CRASH DETECTED (prob 0.640)
+EVENT peak=3.03 g  prob=0.666  crash=1  inference=764 us
+>>> CRASH DETECTED (prob 0.666)
+EVENT peak=3.19 g  prob=0.779  crash=1  inference=812 us
+>>> CRASH DETECTED (prob 0.779)
+EVENT peak=2.84 g  prob=0.657  crash=1  inference=780 us
+>>> CRASH DETECTED (prob 0.657)
+EVENT peak=2.71 g  prob=0.766  crash=1  inference=802 us
+>>> CRASH DETECTED (prob 0.766)
+EVENT peak=1.98 g  prob=0.588  crash=0  inference=748 us
+EVENT peak=1.59 g  prob=0.147  crash=0  inference=797 us
+EVENT peak=2.00 g  prob=0.409  crash=0  inference=818 us
+EVENT peak=2.26 g  prob=0.671  crash=1  inference=814 us
+>>> CRASH DETECTED (prob 0.671)
+EVENT peak=1.62 g  prob=0.385  crash=0  inference=790 us
+EVENT peak=1.75 g  prob=0.472  crash=0  inference=733 us
+EVENT peak=2.03 g  prob=0.270  crash=0  inference=785 us
+EVENT peak=2.12 g  prob=0.493  crash=0  inference=764 us
+EVENT peak=1.80 g  prob=0.625  crash=0  inference=785 us
+EVENT peak=1.79 g  prob=0.588  crash=0  inference=736 us
+EVENT peak=1.94 g  prob=0.448  crash=0  inference=737 us
+EVENT peak=2.02 g  prob=0.313  crash=0  inference=735 us
+EVENT peak=2.13 g  prob=0.601  crash=0  inference=763 us
+EVENT peak=1.95 g  prob=0.594  crash=0  inference=732 us
+EVENT peak=1.52 g  prob=0.115  crash=0  inference=766 us
+EVENT peak=5.19 g  prob=0.961  crash=1  inference=973 us
+>>> CRASH DETECTED (prob 0.961)
+EVENT peak=5.21 g  prob=0.961  crash=1  inference=870 us
+>>> CRASH DETECTED (prob 0.961)
+EVENT peak=4.26 g  prob=0.951  crash=1  inference=854 us
+>>> CRASH DETECTED (prob 0.951)
+EVENT peak=4.16 g  prob=0.926  crash=1  inference=847 us
+>>> CRASH DETECTED (prob 0.926)
+EVENT peak=4.16 g  prob=0.919  crash=1  inference=833 us
+>>> CRASH DETECTED (prob 0.919)
+EVENT peak=4.54 g  prob=0.882  crash=1  inference=808 us
+>>> CRASH DETECTED (prob 0.882)
+EVENT peak=4.04 g  prob=0.866  crash=1  inference=802 us
+>>> CRASH DETECTED (prob 0.866)
+EVENT peak=3.59 g  prob=0.859  crash=1  inference=793 us
+>>> CRASH DETECTED (prob 0.859)
+EVENT peak=3.57 g  prob=0.839  crash=1  inference=798 us
+>>> CRASH DETECTED (prob 0.839)
+EVENT peak=3.39 g  prob=0.831  crash=1  inference=803 us
+>>> CRASH DETECTED (prob 0.831)
