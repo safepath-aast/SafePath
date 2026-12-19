@@ -1,0 +1,12 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "scikit-learn": "1.6.1",
+ "pyarrow": "23.0.1",
+ "huggingface_hub": "1.33.0",
+ "joblib": "1.6.0",
+ "matplotlib": "3.10.0",
+ "dataset_revision": "42e1482d005c0e545379d6cfa4939486c9fe4249",
+ "seed": 42
+}

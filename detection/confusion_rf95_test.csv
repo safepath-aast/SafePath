@@ -1,0 +1,4 @@
+row_0,predicted crash,predicted no crash
+crash,4000,194
+near_miss,189,3211
+normal,895,13612
