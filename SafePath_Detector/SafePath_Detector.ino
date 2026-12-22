@@ -49,8 +49,10 @@ bool readMPU(float a[3], float g[3], bool &clip) {
     if (raw[i] == 32767 || raw[i] == -32768) 
       clip = true;
   }
-  a[0] = raw[0] / 2048.0f;  a[1] = raw[1] / 2048.0f;  a[2] = raw[2] / 2048.0f; // +/-16 g
-  g[0] = raw[4] / 16.4f - gyroBias[0]; // +/-2000 deg/s
+  a[0] = raw[0] / 2048.0f; // +-16 g  
+  a[1] = raw[1] / 2048.0f;  
+  a[2] = raw[2] / 2048.0f;
+  g[0] = raw[4] / 16.4f - gyroBias[0]; // +-2000 deg/s
   g[1] = raw[5] / 16.4f - gyroBias[1];
   g[2] = raw[6] / 16.4f - gyroBias[2];
   return true;
@@ -67,8 +69,8 @@ void setup() {
   writeReg(0x6B, 0x00); delay(100); // wake up
   writeReg(0x19, 9); // sample rate 1 kHz / (1+9) = 100 Hz
   writeReg(0x1A, 0x03); // DLPF ~44 Hz (anti-aliasing for 100 Hz)
-  writeReg(0x1B, 0x18); // gyro  +/-2000 deg/s
-  writeReg(0x1C, 0x18); // accel +/-16 g
+  writeReg(0x1B, 0x18); // gyro  +-2000 deg/s
+  writeReg(0x1C, 0x18); // accel +-16 g
   Wire.beginTransmission(MPU_ADDR); Wire.write(0x75); Wire.endTransmission(false);
   Wire.requestFrom((uint8_t)MPU_ADDR, (uint8_t)1);
   uint8_t who = Wire.read();
@@ -83,8 +85,9 @@ void setup() {
   while (cnt < 200) { 
     if (readRaw(raw)) { 
       for (int k = 0; k < 3; k++) {
-        s[k] += raw[4 + k] / 16.4; cnt++; 
+        s[k] += raw[4 + k] / 16.4; 
       }
+      cnt++;
     } 
     delay(10);
   }
