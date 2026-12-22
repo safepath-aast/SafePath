@@ -1,0 +1,13 @@
+{
+ "class_counts_final.csv": "78b032fe81c49a5c453e5c3a4c1def4f0815d3227f5add3cb46a840e2c6b670d",
+ "confusion_rf95_test.csv": "e55b1133f5b145f9c5c52ca5b643ea9e058dfe39e985fe478af2303f83802e8b",
+ "esp32/safepath_model.h": "2c8853bca772123f8e74f5b443f0da78b35f94631843f01a50abf7107ad74e7d",
+ "features.parquet": "b310660dfbf6cb2fba93377fc06440df308482ac121ba8a2646c821f751afdda",
+ "figures/fig_example_windows.png": "f17d9bcbfe6cda6a0691fcf536157541c2c9e4ef065ebd563f513f348022c0bb",
+ "figures/fig_feature_importance.png": "c623597246a1dabda496603169e6b1075f5339a875a942597d72319753ca66b4",
+ "figures/fig_recall_vs_false_alarms.png": "3a48d2a8c10a8686946510ff66b156baff396a01c045b705d7b57bc1cfd10fb6",
+ "models.joblib": "6facb38217e0123786ad677c62fdb6a341d454be6da0916ac0831a78880712e2",
+ "predictions_test.csv": "b02b644095abcfa7bc6c5bcb3924057388c34fb4fcd84c1924344eeccc5f4397",
+ "results_v2.csv": "dbc1e1645a5363569a1d7c8e97c92502afadf4ca3d20e04b702a7bfe4eec53cd",
+ "versions.json": "c02d5eb89bbde045d2407c76dc192e8498d55e1fc976706a319c673b3c386668"
+}
